@@ -1,0 +1,3042 @@
+
+
+
+paths:
+  static: static
+  uploads: static/images/uploads
+
+
+_snippets_imports:
+  hugo: true
+
+
+collections_config:
+  casestudies:
+    _enabled_editors:
+    - data
+    comment: All cases studies
+    create:
+      path: '[relative_base_path]/{date|year}/{title|slugify}.md'
+    disable_add: false
+    disable_add_folder: true
+    icon: web_stories
+    name: Cases studies
+    path: content/casestudies
+    schemas:
+      default:
+        path: archetypes/casestudies.md
+        remove_empty_inputs: true
+        reorder_inputs: false
+    singular_name: Case study
+  expertises:
+    _enabled_editors:
+    - data
+    - content
+    comment: All expertises
+    create:
+      path: '[relative_base_path]/{title|slugify}.md'
+    disable_add: false
+    disable_add_folder: true
+    icon: school
+    name: Expertises
+    path: content/expertises
+    schemas:
+      default:
+        path: archetypes/expertises.md
+        remove_empty_inputs: true
+        reorder_inputs: false
+    singular_name: Expertise
+  pages:
+    _enabled_editors:
+    - data
+    - content
+    comment: All pages
+    create:
+      path: '[relative_base_path]/{title_page|slugify}/_index.md'
+    disable_add: false
+    disable_add_folder: true
+    icon: description
+    name: Pages
+    path: content
+    schemas:
+      default:
+        path: archetypes/pages.md
+        remove_empty_inputs: true
+        reorder_inputs: false
+    singular_name: Page
+  persons:
+    _enabled_editors:
+    - data
+    - content
+    comment: All persons
+    create:
+      path: '[relative_base_path]/{title|slugify}.md'
+    disable_add: false
+    disable_add_folder: true
+    icon: person
+    name: Persons
+    path: content/persons
+    schemas:
+      default:
+        path: archetypes/persons.md
+        remove_empty_inputs: true
+        reorder_inputs: false
+    singular_name: Person
+  places:
+    _enabled_editors:
+    - data
+    - content
+    comment: All places
+    create:
+      path: '[relative_base_path]/{title|slugify}.md'
+    disable_add: false
+    disable_add_folder: true
+    icon: location_on
+    name: Places
+    path: content/places
+    schemas:
+      default:
+        path: archetypes/places.md
+        remove_empty_inputs: true
+        reorder_inputs: false
+    singular_name: Place
+  posts:
+    _enabled_editors:
+    - data
+    - content
+    comment: All news
+    create:
+      path: '[relative_base_path]/{date|year}/{date|month}/{title|slugify}.md'
+    disable_add: false
+    disable_add_folder: true
+    icon: feed
+    name: News
+    path: content/posts
+    schemas:
+      default:
+        path: archetypes/posts.md
+        remove_empty_inputs: true
+        reorder_inputs: false
+    singular_name: New
+  posts_categories:
+    _enabled_editors:
+    - data
+    - content
+    comment: All news categories
+    create:
+      path: '[relative_base_path]/{title_page|slugify}/_index.md'
+    disable_add: false
+    disable_add_folder: true
+    icon: bookmarks
+    name: Categories
+    path: content/categories
+    schemas:
+      default:
+        path: archetypes/posts_categories.md
+        remove_empty_inputs: true
+        reorder_inputs: false
+    singular_name: Category
+  posts_tags:
+    _enabled_editors:
+    - data
+    - content
+    comment: All news tags
+    create:
+      path: '[relative_base_path]/{title_page|slugify}/_index.md'
+    disable_add: false
+    disable_add_folder: true
+    icon: bookmarks
+    name: Tags
+    path: content/tags
+    schemas:
+      default:
+        path: archetypes/posts_tags.md
+        remove_empty_inputs: true
+        reorder_inputs: false
+    singular_name: Tag
+  products:
+    _enabled_editors:
+    - data
+    - content
+    comment: All products
+    create:
+      path: '[relative_base_path]/{date|year}/{title|slugify}.md'
+    disable_add: false
+    disable_add_folder: true
+    icon: box
+    name: Products
+    path: content/products
+    schemas:
+      default:
+        path: archetypes/products.md
+        remove_empty_inputs: true
+        reorder_inputs: false
+    singular_name: Product
+  products_tags:
+    _enabled_editors:
+    - data
+    comment: All products tags
+    create:
+      path: '[relative_base_path]/{title_page|slugify}/_index.md'
+    disable_add: false
+    disable_add_folder: true
+    icon: bookmarks
+    name: Tags
+    path: content/products_tags
+    schemas:
+      default:
+        path: archetypes/products_tags.md
+        remove_empty_inputs: true
+        reorder_inputs: false
+    singular_name: Tag
+  projects:
+    _enabled_editors:
+    - data
+    comment: All projects
+    create:
+      path: '[relative_base_path]/{date|year}/{title|slugify}.md'
+    disable_add: false
+    disable_add_folder: true
+    icon: space_dashboard
+    name: Projects
+    path: content/projects
+    schemas:
+      default:
+        path: archetypes/projects.md
+        remove_empty_inputs: true
+        reorder_inputs: false
+    singular_name: Project
+  projects_tags:
+    _enabled_editors:
+    - data
+    comment: All projects tags
+    create:
+      path: '[relative_base_path]/{title_page|slugify}/_index.md'
+    disable_add: false
+    disable_add_folder: true
+    icon: bookmarks
+    name: Tags
+    path: content/projects_tags
+    schemas:
+      default:
+        path: archetypes/projects_tags.md
+        remove_empty_inputs: true
+        reorder_inputs: false
+    singular_name: Tag
+  projects_types:
+    _enabled_editors:
+    - data
+    comment: All projects types
+    create:
+      path: '[relative_base_path]/{title_page|slugify}/_index.md'
+    disable_add: false
+    disable_add_folder: true
+    icon: bookmarks
+    name: Types
+    path: content/projects_types
+    schemas:
+      default:
+        path: archetypes/projects_types.md
+        remove_empty_inputs: true
+        reorder_inputs: false
+    singular_name: Type
+  publications:
+    _enabled_editors:
+    - data
+    - content
+    comment: All publications
+    create:
+      path: '[relative_base_path]/{date|year}/{date|month}/{title|slugify}.md'
+    disable_add: false
+    disable_add_folder: true
+    icon: newspaper
+    name: Publications
+    path: content/publications
+    schemas:
+      default:
+        path: archetypes/publications.md
+        remove_empty_inputs: true
+        reorder_inputs: false
+    singular_name: Publication
+  publications_categories:
+    _enabled_editors:
+    - data
+    comment: All publications categories
+    create:
+      path: '[relative_base_path]/{title_page|slugify}/_index.md'
+    disable_add: false
+    disable_add_folder: true
+    icon: bookmarks
+    name: Categories
+    path: content/publications_categories
+    schemas:
+      default:
+        path: archetypes/publications_categories.md
+        remove_empty_inputs: true
+        reorder_inputs: false
+    singular_name: Category
+  services:
+    _enabled_editors:
+    - data
+    - content
+    comment: All services
+    create:
+      path: '[relative_base_path]/{title|slugify}.md'
+    disable_add: false
+    disable_add_folder: true
+    icon: business_center
+    name: Services
+    path: content/services
+    schemas:
+      default:
+        path: archetypes/services.md
+        remove_empty_inputs: true
+        reorder_inputs: false
+    singular_name: Service
+  services_categories:
+    _enabled_editors:
+    - data
+    comment: All services categories
+    create:
+      path: '[relative_base_path]/{title_page|slugify}/_index.md'
+    disable_add: false
+    disable_add_folder: true
+    icon: bookmarks
+    name: Categories
+    path: content/services_categories
+    schemas:
+      default:
+        path: archetypes/services_categories.md
+        remove_empty_inputs: true
+        reorder_inputs: false
+    singular_name: Category
+
+
+
+collection_groups:
+- collections:
+  - casestudies
+  - expertises
+  - pages
+  - persons
+  - places
+  heading: Golbal
+- collections:
+  - products
+  - products_tags
+  heading: Products
+- collections:
+  - posts
+  - posts_categories
+  - posts_tags
+  heading: Posts
+- collections:
+  - projects
+  - projects_tags
+  - projects_types
+  heading: Projects
+- collections:
+  - publications
+  - publications_categories
+  heading: Publications
+- collections:
+  - services
+  - services_categories
+  heading: Services
+
+
+
+_inputs:
+  address:
+    label: Address
+    options:
+      required: false
+      structures: _structures.address
+      subtype: object
+    type: object
+  categories:
+    label: Categories
+    options:
+      value_key:
+      - id
+      - uuid
+      - title
+      - name
+      - path
+      values: collections.categories
+    type: multiselect
+  contact:
+    label: Contact
+    options:
+      required: false
+      structures: _structures.contact
+      subtype: object
+    type: object
+  datas:
+    label: Datas
+    options:
+      required: false
+      structures: _structures.datas
+    singular_name: Data
+    type: array
+  date:
+    instance_value: NOW
+    label: Date
+    options:
+      required: true
+    type: datetime
+  description:
+    comment: Displayed in tabs, search results, and in SMS/Messages/Social networks preview
+    label: Description
+    options:
+      required: false
+    type: textarea
+  draft:
+    label: Draft
+    options:
+      required: false
+    type: switch
+  hero:
+    label: Hero
+    options:
+      required: false
+      structures: _structures.hero
+      subtype: object
+    type: object
+  icon:
+    comment: Icon name from https://icons.getbootstrap.com/
+    label: Icon
+    options:
+      required: false
+    type: text
+  image:
+    comment: Displayed in search results, and in SMS/Messages/Social networks preview
+    label: Image principale
+    options:
+      required: false
+      structures: _structures.image
+      subtype: object
+    type: object
+  images:
+    label: Images
+    options:
+      required: false
+      structures: _structures.images
+    singular_name: Image
+    type: array
+  isIndex:
+    hidden: true
+    label: is not index
+    options:
+      required: false
+    type: switch
+  isPage:
+    hidden: true
+    label: is page
+    options:
+      required: false
+    type: switch
+  offer:
+    label: Offer
+    options:
+      required: false
+      structures: _structures.offer
+      subtype: object
+    type: object
+  persons_expertises:
+    label: Expertises
+    options:
+      value_key:
+      - id
+      - uuid
+      - title
+      - name
+      - path
+      values: collections.expertises
+    type: multiselect
+  persons_places:
+    label: Places
+    options:
+      value_key:
+      - id
+      - uuid
+      - title
+      - name
+      - path
+      values: collections.places
+    type: multiselect
+  posts_expertises:
+    label: Expertises
+    options:
+      value_key:
+      - id
+      - uuid
+      - title
+      - name
+      - path
+      values: collections.expertises
+    type: multiselect
+  press:
+    label: Press
+    options:
+      required: false
+      structures: _structures.press
+      subtype: object
+    type: object
+  products_tags:
+    label: Tags
+    options:
+      value_key:
+      - id
+      - uuid
+      - title
+      - name
+      - path
+      values: collections.products_tags
+    type: multiselect
+  projects_tags:
+    label: Tags
+    options:
+      value_key:
+      - id
+      - uuid
+      - title
+      - name
+      - path
+      values: collections.projects_tags
+    type: multiselect
+  projects_types:
+    label: Types
+    options:
+      value_key:
+      - id
+      - uuid
+      - title
+      - name
+      - path
+      values: collections.projects_types
+    type: multiselect
+  publications_categories:
+    label: Categories
+    options:
+      value_key:
+      - id
+      - uuid
+      - title
+      - name
+      - path
+      values: collections.publications_categories
+    type: select
+  publications_expertises:
+    label: Expertises
+    options:
+      value_key:
+      - id
+      - uuid
+      - title
+      - name
+      - path
+      values: collections.expertises
+    type: multiselect
+  publications_persons:
+    label: Persons
+    options:
+      value_key:
+      - id
+      - uuid
+      - title
+      - name
+      - path
+      values: collections.persons
+    type: multiselect
+  services_categories:
+    label: Categories
+    options:
+      value_key:
+      - id
+      - uuid
+      - title
+      - name
+      - path
+      values: collections.services_categories
+    type: multiselect
+  slug:
+    comment: Leave empty to automate with the title. **Be careful to SEO impact.**
+    label: Slug
+    options:
+      pattern: ^(|[a-z0-9-]+)$
+      pattern_message: Contain only lowercase letters, numbers, and hyphens, with no spaces, accents, or special characters
+      required: false
+    type: text
+  tags:
+    label: Tags
+    options:
+      value_key:
+      - id
+      - uuid
+      - title
+      - name
+      - path
+      values: collections.tags
+    type: multiselect
+  title:
+    comment: Displayed in tabs, search results, and in SMS/Messages/Social networks preview
+    label: Page title
+    options:
+      required: true
+    type: text
+
+
+
+_structures:
+  address:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        city:
+          label: City
+          options:
+            required: false
+          type: text
+        coordinates:
+          comment: 'Easily find contact details: https://www.latlong.net/convert-address-to-lat-long.html'
+          label: Geographic coordinates
+          options:
+            required: false
+            structures: _structures.coordinates
+            subtype: object
+          type: object
+        country:
+          label: Country
+          options:
+            required: false
+          type: text
+        street:
+          label: Street
+          options:
+            required: false
+          type: text
+        zipcode:
+          label: Postal code
+          options:
+            required: false
+          type: text
+      value:
+        city: null
+        coordinates: null
+        country: null
+        street: null
+        zipcode: null
+  arguments:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        icon:
+          comment: Icon name from https://icons.getbootstrap.com/
+          label: Icon
+          options:
+            required: false
+          type: text
+        text:
+          label: Text
+          options:
+            required: false
+          type: text
+      value:
+        icon: null
+        text: null
+  audio:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        autoplay:
+          label: Autoplay
+          options:
+            required: false
+          type: switch
+        loop:
+          label: Loop
+          options:
+            required: false
+          type: switch
+        mp3:
+          comment: MP3 audio file
+          label: MP3
+          options:
+            accepts_mime_types:
+            - audio/mpeg
+            max_file_size: '700000'
+            required: false
+          type: file
+        ogg:
+          comment: OGG audio file
+          label: OGG
+          options:
+            accepts_mime_types:
+            - audio/ogg
+            max_file_size: '700000'
+            required: false
+          type: file
+        transcription:
+          label: Transcription
+          options:
+            required: false
+          type: textarea
+      value:
+        autoplay: null
+        loop: null
+        mp3: null
+        ogg: null
+        transcription: null
+  author:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        image:
+          label: Images
+          options:
+            required: false
+            structures: _structures.image_simple
+            subtype: object
+          type: object
+        text:
+          label: Text
+          options:
+            required: false
+          type: text
+        title:
+          label: Title
+          options:
+            required: false
+          type: text
+      value:
+        image: null
+        text: null
+        title: null
+  blocks:
+    id_key: type
+    remove_empty_inputs: true
+    reorder_inputs: false
+    style: modal
+    values:
+    - _inputs:
+        audio:
+          label: Audios
+          options:
+            required: false
+            structures: _structures.audio
+            subtype: object
+          type: object
+        background:
+          label: With a background?
+          options:
+            required: false
+          type: switch
+        heading:
+          label: Heading
+          options:
+            required: false
+            structures: _structures.heading
+            subtype: object
+          type: object
+      label: Audio
+      preview:
+        icon: audiotrack
+        text:
+        - key: audio
+        - Audio
+      value:
+        audio: null
+        background: null
+        heading: null
+        type: audio
+    - _inputs:
+        background:
+          label: With a background?
+          options:
+            required: false
+          type: switch
+        state:
+          label: State
+          options:
+            required: true
+            value_key: value
+            values:
+            - name: Danger
+              value: danger
+            - name: Dark
+              value: dark
+            - name: Info
+              value: info
+            - name: Light
+              value: light
+            - name: Primary
+              value: primary
+            - name: Secondary
+              value: secondary
+            - name: Success
+              value: success
+            - name: Warning
+              value: warning
+          type: select
+        text_markdown:
+          label: Text
+          options:
+            allow_resize: false
+            initial_height: 100
+            required: false
+          type: markdown
+      label: Alert
+      preview:
+        icon: warning_amber
+        text:
+        - key: alert
+        - Alert
+      value:
+        background: null
+        state: null
+        text_markdown: null
+        type: alert
+    - _inputs:
+        background:
+          label: With a background?
+          options:
+            required: false
+          type: switch
+        chart:
+          label: Chart
+          options:
+            required: false
+            structures: _structures.chart
+            subtype: object
+          type: object
+        grid:
+          label: Grid
+          options:
+            required: true
+            value_key: value
+            values:
+            - name: Small
+              value: small
+            - name: Medium
+              value: medium
+            - name: Large
+              value: large
+            - name: Container
+              value: container
+            - name: Full
+              value: full
+          type: select
+        heading:
+          label: Heading
+          options:
+            required: false
+            structures: _structures.heading
+            subtype: object
+          type: object
+      label: Chart
+      preview:
+        icon: pie_chart
+        text:
+        - key: chart
+        - Chart
+      value:
+        background: null
+        chart: null
+        grid: null
+        heading: null
+        type: chart
+    - _inputs:
+        background:
+          label: With a background?
+          options:
+            required: false
+          type: switch
+        column:
+          label: Column
+          options:
+            max: 6
+            min: 1
+            required: false
+            step: 1
+          type: range
+        heading:
+          label: Heading
+          options:
+            required: false
+            structures: _structures.heading
+            subtype: object
+          type: object
+        items:
+          label: Items
+          options:
+            required: false
+            structures: _structures.items_comparison
+          singular_name: Item
+          type: array
+      label: Comparison
+      preview:
+        icon: compare
+        text:
+        - key: comparison
+        - Comparison
+      value:
+        background: null
+        column: null
+        heading: null
+        items: null
+        type: comparison
+    - _inputs:
+        background:
+          label: With a background?
+          options:
+            required: false
+          type: switch
+        ctas:
+          label: CTAs
+          options:
+            max_items: 2
+            required: false
+            structures: _structures.ctas
+          singular_name: CTA
+          type: array
+        heading:
+          label: Heading
+          options:
+            required: false
+            structures: _structures.heading
+            subtype: object
+          type: object
+      label: Call to action
+      preview:
+        icon: call_to_action
+        text:
+        - key: cta
+        - Call to action
+      value:
+        background: null
+        ctas: null
+        heading: null
+        type: cta
+    - _inputs:
+        background:
+          label: With a background?
+          options:
+            required: false
+          type: switch
+        column:
+          label: Column
+          options:
+            max: 6
+            min: 1
+            required: false
+            step: 1
+          type: range
+        heading:
+          label: Heading
+          options:
+            required: false
+            structures: _structures.heading
+            subtype: object
+          type: object
+        items:
+          label: Items
+          options:
+            required: false
+            structures: _structures.items_datas
+          singular_name: Item
+          type: array
+      label: Datas
+      preview:
+        icon: data_usage
+        text:
+        - key: datas
+        - Datas
+      value:
+        background: null
+        column: null
+        heading: null
+        items: null
+        type: datas
+    - _inputs:
+        background:
+          label: With a background?
+          options:
+            required: false
+          type: switch
+        ctas:
+          label: CTAs
+          options:
+            max_items: 2
+            required: false
+            structures: _structures.ctas
+          singular_name: CTA
+          type: array
+        direction:
+          label: Direction
+          options:
+            required: false
+            value_key: value
+            values:
+            - name: Ltr
+              value: ltr
+            - name: Rtl
+              value: rtl
+          type: select
+        image:
+          label: Images
+          options:
+            required: false
+            structures: _structures.image
+            subtype: object
+          type: object
+        notes:
+          comment: To link a word in the text to a note, suffix it with . Notes and  are linked by their order.
+          label: Notes
+          options:
+            required: false
+            structures: _structures.notes
+          singular_name: Note
+          type: array
+        surtitle:
+          label: Surtitle
+          options:
+            required: false
+          type: text
+        text_markdown:
+          label: Text
+          options:
+            allow_resize: false
+            initial_height: 100
+            required: false
+          type: markdown
+        title:
+          label: Title
+          options:
+            required: false
+          type: text
+      label: Editorial
+      preview:
+        icon: vertical_split
+        text:
+        - key: editorial
+        - Editorial
+      value:
+        background: null
+        ctas: null
+        direction: null
+        image: null
+        notes: null
+        surtitle: null
+        text_markdown: null
+        title: null
+        type: editorial
+    - _inputs:
+        background:
+          label: With a background?
+          options:
+            required: false
+          type: switch
+        embed:
+          label: Embed
+          options:
+            required: false
+          type: textarea
+        heading:
+          label: Heading
+          options:
+            required: false
+            structures: _structures.heading
+            subtype: object
+          type: object
+      label: Embed
+      preview:
+        icon: code
+        text:
+        - key: embed
+        - Embed
+      value:
+        background: null
+        embed: null
+        heading: null
+        type: embed
+    - _inputs:
+        background:
+          label: With a background?
+          options:
+            required: false
+          type: switch
+        heading:
+          label: Heading
+          options:
+            required: false
+            structures: _structures.heading
+            subtype: object
+          type: object
+        items:
+          label: Items
+          options:
+            required: false
+            structures: _structures.items_faq
+          singular_name: Item
+          type: array
+      label: FAQ
+      preview:
+        icon: quiz
+        text:
+        - key: faq
+        - FAQ
+      value:
+        background: null
+        heading: null
+        items: null
+        type: faq
+    - _inputs:
+        background:
+          label: With a background?
+          options:
+            required: false
+          type: switch
+        figure:
+          label: Figure
+          options:
+            required: false
+            structures: _structures.figure
+            subtype: object
+          type: object
+        grid:
+          label: Grid
+          options:
+            required: true
+            value_key: value
+            values:
+            - name: Small
+              value: small
+            - name: Medium
+              value: medium
+            - name: Large
+              value: large
+            - name: Container
+              value: container
+            - name: Full
+              value: full
+          type: select
+        heading:
+          label: Heading
+          options:
+            required: false
+            structures: _structures.heading
+            subtype: object
+          type: object
+        offset:
+          label: Offset
+          options:
+            required: false
+            value_key: value
+            values:
+            - name: Start
+              value: start
+            - name: Center
+              value: center
+            - name: End
+              value: end
+          type: select
+      label: Figure
+      preview:
+        icon: image
+        text:
+        - key: figure
+        - Figure
+      value:
+        background: null
+        figure: null
+        grid: null
+        heading: null
+        offset: null
+        type: figure
+    - _inputs:
+        background:
+          label: With a background?
+          options:
+            required: false
+          type: switch
+        grid:
+          label: Grid
+          options:
+            required: true
+            value_key: value
+            values:
+            - name: Small
+              value: small
+            - name: Medium
+              value: medium
+            - name: Large
+              value: large
+            - name: Container
+              value: container
+            - name: Full
+              value: full
+          type: select
+        heading:
+          label: Heading
+          options:
+            required: false
+            structures: _structures.heading
+            subtype: object
+          type: object
+        items:
+          label: Items
+          options:
+            required: false
+            structures: _structures.items
+          singular_name: Item
+          type: array
+        name:
+          label: Name
+          options:
+            required: false
+          type: text
+        offset:
+          label: Offset
+          options:
+            required: false
+            value_key: value
+            values:
+            - name: Start
+              value: start
+            - name: Center
+              value: center
+            - name: End
+              value: end
+          type: select
+        submit:
+          label: Send button text
+          options:
+            required: false
+          type: text
+      label: Form
+      preview:
+        icon: send
+        text:
+        - key: form
+        - Form
+      value:
+        background: null
+        grid: null
+        heading: null
+        items: null
+        name: null
+        offset: null
+        submit: null
+        type: form
+    - _inputs:
+        background:
+          label: With a background?
+          options:
+            required: false
+          type: switch
+        column:
+          label: Column
+          options:
+            max: 6
+            min: 1
+            required: false
+            step: 1
+          type: range
+        gallery:
+          label: Gallery
+          options:
+            required: false
+            structures: _structures.gallery
+          type: array
+        heading:
+          label: Heading
+          options:
+            required: false
+            structures: _structures.heading
+            subtype: object
+          type: object
+      label: Gallery
+      preview:
+        icon: view_module
+        text:
+        - key: gallery
+        - Gallery
+      value:
+        background: null
+        column: null
+        gallery: null
+        heading: null
+        type: gallery
+    - _inputs:
+        background:
+          label: With a background?
+          options:
+            required: false
+          type: switch
+        heading:
+          label: Heading
+          options:
+            required: false
+            structures: _structures.heading
+            subtype: object
+          type: object
+        images:
+          label: Images
+          options:
+            required: false
+            structures: _structures.images
+          singular_name: Image
+          type: array
+      label: Images
+      preview:
+        icon: collections
+        text:
+        - key: images
+        - Images
+      value:
+        background: null
+        heading: null
+        images: null
+        type: images
+    - _inputs:
+        background:
+          label: With a background?
+          options:
+            required: false
+          type: switch
+        column:
+          label: Column
+          options:
+            max: 6
+            min: 1
+            required: false
+            step: 1
+          type: range
+        heading:
+          label: Heading
+          options:
+            required: false
+            structures: _structures.heading
+            subtype: object
+          type: object
+        items:
+          label: Items
+          options:
+            required: false
+            structures: _structures.items_informations
+          singular_name: Item
+          type: array
+      label: Informations
+      preview:
+        icon: dashboard
+        text:
+        - key: informations
+        - Informations
+      value:
+        background: null
+        column: null
+        heading: null
+        items: null
+        type: informations
+    - _inputs:
+        background:
+          label: With a background?
+          options:
+            required: false
+          type: switch
+        count:
+          comment: Items to display
+          label: Count
+          options:
+            max: 10
+            min: 1
+            required: false
+            step: 1
+          type: range
+        ctas:
+          label: CTAs
+          options:
+            max_items: 2
+            required: false
+            structures: _structures.ctas
+          singular_name: CTA
+          type: array
+        heading:
+          label: Heading
+          options:
+            required: false
+            structures: _structures.heading
+            subtype: object
+          type: object
+        limit:
+          label: Limit
+          options:
+            max: 10
+            min: 1
+            required: false
+            step: 1
+          type: range
+      label: Instagram
+      preview:
+        icon: web_stories
+        text:
+        - key: instagram
+        - Instagram
+      value:
+        background: null
+        count: null
+        ctas: null
+        heading: null
+        limit: null
+        type: instagram
+    - _inputs:
+        background:
+          label: With a background?
+          options:
+            required: false
+          type: switch
+        count:
+          comment: Items to display
+          label: Count
+          options:
+            max: 10
+            min: 1
+            required: false
+            step: 1
+          type: range
+        heading:
+          label: Heading
+          options:
+            required: false
+            structures: _structures.heading
+            subtype: object
+          type: object
+        layout:
+          label: Layout
+          options:
+            required: false
+            value_key: value
+            values:
+            - name: Grid
+              value: grid
+            - name: List
+              value: list
+          type: select
+        section:
+          label: Section
+          options:
+            required: false
+            value_key: value
+            values:
+            - name: Casestudies
+              value: casestudies
+            - name: Expertises
+              value: expertises
+            - name: Pages
+              value: pages
+            - name: Persons
+              value: persons
+            - name: Places
+              value: places
+            - name: Posts
+              value: posts
+            - name: Categories
+              value: categories
+            - name: Tags
+              value: tags
+            - name: Products
+              value: products
+            - name: Products tags
+              value: products_tags
+            - name: Projects
+              value: projects
+            - name: Projects tags
+              value: projects_tags
+            - name: Projects types
+              value: projects_types
+            - name: Publications
+              value: publications
+            - name: Publications categories
+              value: publications_categories
+            - name: Services
+              value: services
+            - name: Services categories
+              value: services_categories
+          type: select
+        show_more:
+          label: Show more?
+          options:
+            required: false
+          type: switch
+      label: Latest items
+      preview:
+        icon: view_timeline
+        text:
+        - key: latest
+        - Latest items
+      value:
+        background: null
+        count: null
+        heading: null
+        layout: null
+        section: null
+        show_more: null
+        type: latest
+    - _inputs:
+        background:
+          label: With a background?
+          options:
+            required: false
+          type: switch
+        carousel:
+          comment: Only for carousel display
+          label: Carousel configuration
+          options:
+            required: false
+            structures: _structures.carousel
+            subtype: object
+          type: object
+        heading:
+          label: Heading
+          options:
+            required: false
+            structures: _structures.heading
+            subtype: object
+          type: object
+        items:
+          label: Items
+          options:
+            required: false
+            structures: _structures.items_logos
+          singular_name: Item
+          type: array
+        layout:
+          label: Layout
+          options:
+            required: false
+            value_key: value
+            values:
+            - name: Grid
+              value: grid
+            - name: Carousel
+              value: carousel
+          type: select
+      label: Logos
+      preview:
+        icon: grain
+        text:
+        - key: logos
+        - Logos
+      value:
+        background: null
+        carousel: null
+        heading: null
+        items: null
+        layout: null
+        type: logos
+    - _inputs:
+        background:
+          label: With a background?
+          options:
+            required: false
+          type: switch
+        coordinates:
+          comment: 'Easily find contact details: https://www.latlong.net/convert-address-to-lat-long.html'
+          label: Geographic coordinates
+          options:
+            required: false
+            structures: _structures.coordinates
+            subtype: object
+          type: object
+        grid:
+          label: Grid
+          options:
+            required: true
+            value_key: value
+            values:
+            - name: Small
+              value: small
+            - name: Medium
+              value: medium
+            - name: Large
+              value: large
+            - name: Container
+              value: container
+            - name: Full
+              value: full
+          type: select
+        heading:
+          label: Heading
+          options:
+            required: false
+            structures: _structures.heading
+            subtype: object
+          type: object
+        show_places:
+          comment: Only if you have places already saved (this will disable the marker below)
+          label: Show all registered places?
+          options:
+            required: false
+          type: switch
+        zoom:
+          label: Zoom
+          options:
+            max: 20
+            min: 1
+            required: false
+            step: 1
+          type: number
+      label: Map
+      preview:
+        icon: map
+        text:
+        - key: map
+        - Map
+      value:
+        background: null
+        coordinates: null
+        grid: null
+        heading: null
+        show_places: null
+        type: map
+        zoom: null
+    - _inputs:
+        background:
+          label: With a background?
+          options:
+            required: false
+          type: switch
+        form:
+          label: Form
+          options:
+            required: false
+            structures: _structures.form
+            subtype: object
+          type: object
+        heading:
+          label: Heading
+          options:
+            required: false
+            structures: _structures.heading
+            subtype: object
+          type: object
+      label: Newsletter
+      preview:
+        icon: attach_email
+        text:
+        - key: newsletter
+        - Newsletter
+      value:
+        background: null
+        form: null
+        heading: null
+        type: newsletter
+    - _inputs:
+        align:
+          label: Alignment
+          options:
+            required: false
+            value_key: value
+            values:
+            - name: Start
+              value: start
+            - name: Center
+              value: center
+            - name: End
+              value: end
+          type: select
+        background:
+          label: With a background?
+          options:
+            required: false
+          type: switch
+        ctas:
+          label: CTAs
+          options:
+            max_items: 2
+            required: false
+            structures: _structures.ctas
+          singular_name: CTA
+          type: array
+        grid:
+          label: Grid
+          options:
+            required: true
+            value_key: value
+            values:
+            - name: Small
+              value: small
+            - name: Medium
+              value: medium
+            - name: Large
+              value: large
+            - name: Container
+              value: container
+            - name: Full
+              value: full
+          type: select
+        notes:
+          comment: To link a word in the text to a note, suffix it with . Notes and  are linked by their order.
+          label: Notes
+          options:
+            required: false
+            structures: _structures.notes
+          singular_name: Note
+          type: array
+        offset:
+          label: Offset
+          options:
+            required: false
+            value_key: value
+            values:
+            - name: Start
+              value: start
+            - name: Center
+              value: center
+            - name: End
+              value: end
+          type: select
+        surtitle:
+          label: Surtitle
+          options:
+            required: false
+          type: text
+        text_markdown:
+          label: Text
+          options:
+            allow_resize: false
+            initial_height: 100
+            required: false
+          type: markdown
+        title:
+          label: Title
+          options:
+            required: false
+          type: text
+      label: Paragraph
+      preview:
+        icon: subject
+        text:
+        - key: paragraph
+        - Paragraph
+      value:
+        align: null
+        background: null
+        ctas: null
+        grid: null
+        notes: null
+        offset: null
+        surtitle: null
+        text_markdown: null
+        title: null
+        type: paragraph
+    - _inputs:
+        background:
+          label: With a background?
+          options:
+            required: false
+          type: switch
+        carousel:
+          comment: Only for carousel display
+          label: Carousel configuration
+          options:
+            required: false
+            structures: _structures.carousel
+            subtype: object
+          type: object
+        column:
+          label: Column
+          options:
+            max: 2
+            min: 1
+            required: false
+            step: 1
+          type: range
+        heading:
+          label: Heading
+          options:
+            required: false
+            structures: _structures.heading
+            subtype: object
+          type: object
+        items:
+          label: Items
+          options:
+            required: false
+            structures: _structures.items_pushes
+          singular_name: Item
+          type: array
+        layout:
+          label: Layout
+          options:
+            required: false
+            value_key: value
+            values:
+            - name: Grid
+              value: grid
+            - name: Carousel
+              value: carousel
+          type: select
+      label: Pushes
+      preview:
+        icon: panorama_wide_angle
+        text:
+        - key: pushes
+        - Pushes
+      value:
+        background: null
+        carousel: null
+        column: null
+        heading: null
+        items: null
+        layout: null
+        type: pushes
+    - _inputs:
+        author:
+          label: Author
+          options:
+            required: false
+            structures: _structures.author
+            subtype: object
+          type: object
+        background:
+          label: With a background?
+          options:
+            required: false
+          type: switch
+        quote:
+          label: Quote
+          options:
+            allow_resize: false
+            initial_height: 100
+            required: false
+          type: markdown
+      label: Quote
+      preview:
+        icon: format_quote
+        text:
+        - key: quote
+        - Quote
+      value:
+        author: null
+        background: null
+        quote: null
+        type: quote
+    - _inputs:
+        background:
+          label: With a background?
+          options:
+            required: false
+          type: switch
+        heading:
+          label: Heading
+          options:
+            required: false
+            structures: _structures.heading
+            subtype: object
+          type: object
+      label: Search
+      preview:
+        icon: search
+        text:
+        - key: search
+        - Search
+      value:
+        background: null
+        heading: null
+        type: search
+    - _inputs:
+        background:
+          label: With a background?
+          options:
+            required: false
+          type: switch
+        heading:
+          label: Heading
+          options:
+            required: false
+            structures: _structures.heading
+            subtype: object
+          type: object
+        items:
+          label: nolabel
+          options:
+            value_key:
+            - id
+            - uuid
+            - title
+            - name
+            - path
+            values: collections.selected
+          type: multiselect
+        layout:
+          label: Layout
+          options:
+            required: false
+            value_key: value
+            values:
+            - name: Grid
+              value: grid
+            - name: List
+              value: list
+          type: select
+        section:
+          hidden: true
+          label: section
+          options:
+            required: false
+          type: text
+        show_more:
+          label: Show more?
+          options:
+            required: false
+          type: switch
+      label: Selection <no value>
+      preview:
+        icon: checklist_rtl
+        text:
+        - key: selected
+        - Selection <no value>
+      value:
+        background: null
+        heading: null
+        items: null
+        layout: null
+        section: null
+        show_more: null
+        type: selected
+    - _inputs:
+        background:
+          label: With a background?
+          options:
+            required: false
+          type: switch
+        carousel:
+          comment: Only for carousel display
+          label: Carousel configuration
+          options:
+            required: false
+            structures: _structures.carousel
+            subtype: object
+          type: object
+        heading:
+          label: Heading
+          options:
+            required: false
+            structures: _structures.heading
+            subtype: object
+          type: object
+        items:
+          label: Items
+          options:
+            required: false
+            structures: _structures.items_testimonials
+          singular_name: Item
+          type: array
+        layout:
+          label: Layout
+          options:
+            required: false
+            value_key: value
+            values:
+            - name: Grid
+              value: grid
+            - name: Carousel
+              value: carousel
+          type: select
+      label: Testimonials
+      preview:
+        icon: 3p
+        text:
+        - key: testimonials
+        - Testimonials
+      value:
+        background: null
+        carousel: null
+        heading: null
+        items: null
+        layout: null
+        type: testimonials
+    - _inputs:
+        background:
+          label: With a background?
+          options:
+            required: false
+          type: switch
+        heading:
+          label: Heading
+          options:
+            required: false
+            structures: _structures.heading
+            subtype: object
+          type: object
+        items:
+          label: Items
+          options:
+            required: false
+            structures: _structures.items_timeline
+          singular_name: Item
+          type: array
+      label: Timeline
+      preview:
+        icon: timeline
+        text:
+        - key: timeline
+        - Timeline
+      value:
+        background: null
+        heading: null
+        items: null
+        type: timeline
+    - _inputs:
+        background:
+          label: With a background?
+          options:
+            required: false
+          type: switch
+        heading:
+          label: Heading
+          options:
+            required: false
+            structures: _structures.heading
+            subtype: object
+          type: object
+      label: Title
+      preview:
+        icon: format_h2
+        text:
+        - key: title
+        - Title
+      value:
+        background: null
+        heading: null
+        type: title
+    - _inputs:
+        background:
+          label: With a background?
+          options:
+            required: false
+          type: switch
+        grid:
+          label: Grid
+          options:
+            required: true
+            value_key: value
+            values:
+            - name: Small
+              value: small
+            - name: Medium
+              value: medium
+            - name: Large
+              value: large
+            - name: Container
+              value: container
+            - name: Full
+              value: full
+          type: select
+        heading:
+          label: Heading
+          options:
+            required: false
+            structures: _structures.heading
+            subtype: object
+          type: object
+        video:
+          label: Video
+          options:
+            required: false
+            structures: _structures.video
+            subtype: object
+          type: object
+      label: Video
+      preview:
+        icon: videocam
+        text:
+        - key: video
+        - Video
+      value:
+        background: null
+        grid: null
+        heading: null
+        type: video
+        video: null
+  carousel:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        params:
+          label: Params
+          options:
+            required: false
+            structures: _structures.params
+            subtype: object
+          type: object
+        responsive:
+          label: Responsive
+          options:
+            required: false
+            structures: _structures.responsive
+          type: array
+      value:
+        params: null
+        responsive: null
+  chart:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        data:
+          comment: 'Documentation: https://www.chartjs.org/docs/'
+          label: Data (code)
+          options:
+            required: false
+            syntax: JSON
+          type: code
+        items:
+          label: Items
+          options:
+            required: false
+            structures: _structures.items_chart
+          singular_name: Item
+          type: array
+        title:
+          label: Title
+          options:
+            required: false
+          type: text
+        type:
+          label: Chart type
+          options:
+            required: false
+            value_key: value
+            values:
+            - name: Bar
+              value: bar
+            - name: Pie
+              value: pie
+            - name: Line
+              value: line
+            - name: Polar area
+              value: polarArea
+            - name: Radar
+              value: radar
+          type: select
+      value:
+        data: null
+        title: null
+        type: null
+  contact:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        email:
+          label: Email
+          options:
+            required: false
+          type: email
+        phone:
+          comment: 'International format, e.g: +33 1 23 45 67 89'
+          label: Telephone Number
+          options:
+            required: false
+          type: text
+        socials:
+          label: Socials
+          options:
+            required: false
+            structures: _structures.socials
+          singular_name: Social
+          type: array
+      value:
+        email: null
+        phone: null
+        socials: null
+  coordinates:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        lat:
+          label: Latitude
+          options:
+            required: false
+          type: number
+        lng:
+          label: Longitude
+          options:
+            required: false
+          type: number
+      value:
+        lat: null
+        lng: null
+  cta:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        blank:
+          label: Is blank?
+          options:
+            required: false
+          type: switch
+        lang:
+          comment: Enter code lang (e.g. fr) if different of the current page language
+          label: Language
+          options:
+            required: false
+          type: text
+        text:
+          label: Text
+          options:
+            required: false
+          type: text
+        url:
+          label: URL
+          options:
+            required: false
+          type: url
+      value:
+        blank: null
+        lang: null
+        text: null
+        url: null
+  ctas:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        blank:
+          label: Is blank?
+          options:
+            required: false
+          type: switch
+        lang:
+          comment: Enter code lang (e.g. fr) if different of the current page language
+          label: Language
+          options:
+            required: false
+          type: text
+        text:
+          label: Text
+          options:
+            required: false
+          type: text
+        url:
+          label: URL
+          options:
+            required: false
+          type: url
+      value:
+        blank: null
+        lang: null
+        text: null
+        url: null
+  datas:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        text:
+          label: Text
+          options:
+            required: false
+          type: text
+        title:
+          label: Title
+          options:
+            required: false
+          type: text
+      value:
+        text: null
+        title: null
+  figure:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        alt:
+          comment: For an image that conveys information (leave blank if decorative image)
+          label: Text alternative
+          options:
+            required: false
+          type: text
+        credit:
+          label: Credit
+          options:
+            allow_resize: false
+            initial_height: 100
+            required: false
+          type: markdown
+        legend:
+          label: Legend
+          options:
+            required: false
+          type: text
+        screenshot:
+          comment: Add fake browser
+          label: Is screenshot?
+          options:
+            required: false
+          type: switch
+        src:
+          comment: 'Resize and compress image before sending : https://bulkresizephotos.com/fr?quality=90&type=width&width=1600'
+          label: Image
+          options:
+            accepts_mime_types:
+            - image/gif
+            - image/jpeg
+            - image/png
+            - image/webp
+            - image/svg+xml
+            max_file_size: '700000'
+            paths:
+              static: static/images/uploads
+              uploads: /assets/images/uploads
+            required: false
+          type: image
+      value:
+        alt: null
+        credit: null
+        legend: null
+        screenshot: null
+        src: null
+  gallery:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        alt:
+          comment: For an image that conveys information (leave blank if decorative image)
+          label: Text alternative
+          options:
+            required: false
+          type: text
+        credit:
+          label: Credit
+          options:
+            allow_resize: false
+            initial_height: 100
+            required: false
+          type: markdown
+        legend:
+          label: Legend
+          options:
+            required: false
+          type: text
+        src:
+          comment: 'Resize and compress image before sending : https://bulkresizephotos.com/fr?quality=90&type=width&width=1600'
+          label: Image
+          options:
+            accepts_mime_types:
+            - image/gif
+            - image/jpeg
+            - image/png
+            - image/webp
+            - image/svg+xml
+            max_file_size: '700000'
+            paths:
+              static: static/images/uploads
+              uploads: /assets/images/uploads
+            required: false
+          type: image
+      value:
+        alt: null
+        credit: null
+        legend: null
+        src: null
+  heading:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        surtitle:
+          label: Surtitle
+          options:
+            required: false
+          type: text
+        text_markdown:
+          label: Text
+          options:
+            allow_resize: false
+            initial_height: 100
+            required: false
+          type: markdown
+        title:
+          label: Title
+          options:
+            required: false
+          type: text
+      value:
+        surtitle: null
+        text_markdown: null
+        title: null
+  hero:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        align:
+          label: Alignment
+          options:
+            required: false
+            value_key: value
+            values:
+            - name: Start
+              value: start
+            - name: Center
+              value: center
+            - name: End
+              value: end
+          type: select
+        ctas:
+          label: CTAs
+          options:
+            max_items: 2
+            required: false
+            structures: _structures.ctas
+          singular_name: CTA
+          type: array
+        image:
+          label: Images
+          options:
+            required: false
+            structures: _structures.image
+            subtype: object
+          type: object
+        surtitle:
+          label: Surtitle
+          options:
+            required: false
+          type: text
+        text_markdown:
+          label: Text
+          options:
+            allow_resize: false
+            initial_height: 100
+            required: false
+          type: markdown
+        title:
+          label: Title
+          options:
+            required: false
+          type: text
+        video:
+          label: Video
+          options:
+            required: false
+            structures: _structures.video
+            subtype: object
+          type: object
+      value:
+        align: null
+        ctas: null
+        surtitle: null
+        text_markdown: null
+        title: null
+  image:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        alt:
+          comment: For an image that conveys information (leave blank if decorative image)
+          label: Text alternative
+          options:
+            required: false
+          type: text
+        credit:
+          label: Credit
+          options:
+            allow_resize: false
+            initial_height: 100
+            required: false
+          type: markdown
+        src:
+          comment: 'Resize and compress image before sending : https://bulkresizephotos.com/fr?quality=90&type=width&width=1600'
+          label: Image
+          options:
+            accepts_mime_types:
+            - image/gif
+            - image/jpeg
+            - image/png
+            - image/webp
+            - image/svg+xml
+            max_file_size: '700000'
+            paths:
+              static: static/images/uploads
+              uploads: /assets/images/uploads
+            required: false
+          type: image
+      value:
+        alt: null
+        credit: null
+        src: null
+  images:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        alt:
+          comment: For an image that conveys information (leave blank if decorative image)
+          label: Text alternative
+          options:
+            required: false
+          type: text
+        credit:
+          label: Credit
+          options:
+            allow_resize: false
+            initial_height: 100
+            required: false
+          type: markdown
+        half:
+          label: Half size?
+          options:
+            required: false
+          type: switch
+        legend:
+          label: Legend
+          options:
+            required: false
+          type: text
+        src:
+          comment: 'Resize and compress image before sending : https://bulkresizephotos.com/fr?quality=90&type=width&width=1600'
+          label: Image
+          options:
+            accepts_mime_types:
+            - image/gif
+            - image/jpeg
+            - image/png
+            - image/webp
+            - image/svg+xml
+            max_file_size: '700000'
+            paths:
+              static: static/images/uploads
+              uploads: /assets/images/uploads
+            required: false
+          type: image
+      value:
+        alt: null
+        credit: null
+        half: null
+        legend: null
+        src: null
+  items_comparison:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        arguments:
+          label: Arguments
+          options:
+            required: false
+            structures: _structures.arguments
+          singular_name: Argument
+          type: array
+        badge:
+          comment: Show a badge
+          label: Badge
+          options:
+            required: false
+          type: text
+        cta:
+          label: CTA
+          options:
+            required: false
+            structures: _structures.cta
+            subtype: object
+          type: object
+        is_highlighted:
+          label: Is highlighted?
+          options:
+            required: false
+          type: switch
+        offer:
+          label: Offer
+          options:
+            required: false
+            structures: _structures.offer
+            subtype: object
+          type: object
+        text:
+          label: Text
+          options:
+            required: false
+          type: text
+        title:
+          label: Title
+          options:
+            required: false
+          type: text
+      value:
+        arguments: null
+        badge: null
+        cta: null
+        is_highlighted: null
+        offer: null
+        text: null
+        title: null
+  items_datas:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        limit:
+          label: Limit
+          options:
+            required: false
+          type: number
+        prefix:
+          label: Prefix
+          options:
+            required: false
+          type: text
+        suffix:
+          comment: 'e.g: %'
+          label: Suffix
+          options:
+            required: false
+          type: text
+        text:
+          label: Text
+          options:
+            required: false
+          type: text
+        title:
+          label: Title
+          options:
+            required: false
+          type: text
+        value_number:
+          label: Value
+          options:
+            required: false
+          type: number
+      value:
+        limit: null
+        prefix: null
+        suffix: null
+        text: null
+        title: null
+        value_number: null
+  items_faq:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        name:
+          label: Name
+          options:
+            required: false
+          type: text
+        open:
+          label: Open?
+          options:
+            required: false
+          type: switch
+        summary:
+          label: Summary
+          options:
+            required: false
+          type: text
+        text_markdown:
+          label: Text
+          options:
+            allow_resize: false
+            initial_height: 100
+            required: false
+          type: markdown
+        title:
+          label: Title
+          options:
+            required: false
+          type: text
+      value:
+        name: null
+        open: null
+        summary: null
+        text_markdown: null
+        title: null
+  items_informations:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        cta:
+          label: CTA
+          options:
+            required: false
+            structures: _structures.cta
+            subtype: object
+          type: object
+        icon:
+          comment: Icon name from https://icons.getbootstrap.com/
+          label: Icon
+          options:
+            required: false
+          type: text
+        image:
+          label: Images
+          options:
+            required: false
+            structures: _structures.image_simple
+            subtype: object
+          type: object
+        text:
+          label: Text
+          options:
+            required: false
+          type: text
+        title:
+          label: Title
+          options:
+            required: false
+          type: text
+      value:
+        cta: null
+        icon: null
+        image: null
+        text: null
+        title: null
+  items_logos:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        src:
+          comment: 'Resize and compress image before sending : https://bulkresizephotos.com/fr?quality=90&type=width&width=1600'
+          label: Image
+          options:
+            accepts_mime_types:
+            - image/gif
+            - image/jpeg
+            - image/png
+            - image/webp
+            - image/svg+xml
+            max_file_size: '700000'
+            paths:
+              static: static/images/uploads
+              uploads: /assets/images/uploads
+            required: false
+          type: image
+        title:
+          label: Title
+          options:
+            required: false
+          type: text
+        url:
+          label: URL
+          options:
+            required: false
+          type: url
+      value:
+        src: null
+        title: null
+        url: null
+  items_pushes:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        card:
+          comment: Adds a background behind the text
+          label: Is card?
+          options:
+            required: false
+          type: switch
+        color:
+          label: Color
+          options:
+            format: hex
+            required: false
+          type: color
+        cta:
+          label: CTA
+          options:
+            required: false
+            structures: _structures.cta
+            subtype: object
+          type: object
+        darken:
+          label: Darken?
+          options:
+            required: false
+          type: switch
+        image:
+          label: Images
+          options:
+            required: false
+            structures: _structures.image
+            subtype: object
+          type: object
+        offset:
+          label: Offset
+          options:
+            required: false
+            value_key: value
+            values:
+            - name: Start
+              value: start
+            - name: Center
+              value: center
+            - name: End
+              value: end
+          type: select
+        text:
+          label: Text
+          options:
+            required: false
+          type: text
+        title:
+          label: Title
+          options:
+            required: false
+          type: text
+      value:
+        card: null
+        color: null
+        cta: null
+        darken: null
+        image: null
+        offset: null
+        text: null
+        title: null
+  items_testimonials:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        author:
+          label: Author
+          options:
+            required: false
+            structures: _structures.author
+            subtype: object
+          type: object
+        quote:
+          label: Quote
+          options:
+            allow_resize: false
+            initial_height: 100
+            required: false
+          type: markdown
+      value:
+        author: null
+        quote: null
+  items_timeline:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        surtitle:
+          label: Surtitle
+          options:
+            required: false
+          type: text
+        text_markdown:
+          label: Text
+          options:
+            allow_resize: false
+            initial_height: 100
+            required: false
+          type: markdown
+        title:
+          label: Title
+          options:
+            required: false
+          type: text
+      value:
+        surtitle: null
+        text_markdown: null
+        title: null
+  notes:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        text:
+          label: Text
+          options:
+            required: false
+          type: text
+      value:
+        text: null
+  offer:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        discount:
+          comment: 'Amount of the reduction, e.g: 30%'
+          label: Discount
+          options:
+            pattern: ^[0-9]*(%?)$
+            pattern_message: Value only (without currency)
+            required: false
+          type: text
+        hide_price:
+          label: Hide price
+          options:
+            required: false
+          type: switch
+        price:
+          comment: 'e.g: 300000 (for 300 000 €)'
+          label: Price
+          options:
+            required: false
+          type: number
+        text:
+          label: Text
+          options:
+            required: false
+          type: text
+      value:
+        discount: null
+        hide_price: null
+        price: null
+        text: null
+  press:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        title:
+          label: Title
+          options:
+            required: false
+          type: text
+        url:
+          label: URL
+          options:
+            required: false
+          type: url
+      value:
+        title: null
+        url: null
+  socials:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        plateform:
+          label: Platform
+          options:
+            required: true
+            value_key: value
+            values:
+            - name: Facebook
+              value: facebook
+            - name: Github
+              value: github
+            - name: Google
+              value: google
+            - name: Instagram
+              value: instagram
+            - name: Linkedin
+              value: linkedin
+            - name: Pinterest
+              value: pinterest
+            - name: Threads
+              value: threads
+            - name: Tiktok
+              value: tiktok
+            - name: Twitch
+              value: twitch
+            - name: Twitter
+              value: twitter
+            - name: Vimeo
+              value: vimeo
+            - name: Youtube
+              value: youtube
+          type: select
+        url:
+          label: URL
+          options:
+            required: false
+          type: url
+      value:
+        plateform: null
+        url: null
+  video:
+    remove_empty_inputs: true
+    reorder_inputs: false
+    values:
+    - _inputs:
+        autoplay:
+          label: Autoplay
+          options:
+            required: false
+          type: switch
+        controls:
+          label: Controls
+          options:
+            required: false
+          type: switch
+        legend:
+          label: Legend
+          options:
+            required: false
+          type: text
+        loop:
+          label: Loop
+          options:
+            required: false
+          type: switch
+        mp4:
+          comment: MP4 video file
+          label: MP4
+          options:
+            accepts_mime_types:
+            - video/mp4
+            max_file_size: '5000000'
+            required: false
+          type: file
+        poster:
+          comment: Placehoster image for video
+          label: Poster
+          options:
+            accepts_mime_types:
+            - image/gif
+            - image/jpeg
+            - image/png
+            - image/webp
+            - image/svg+xml
+            max_file_size: '700000'
+            paths:
+              static: static/images/uploads
+              uploads: /assets/images/uploads
+            required: false
+          type: image
+        transcription:
+          label: Transcription
+          options:
+            required: false
+          type: textarea
+        webm:
+          comment: WEBM video file
+          label: WEBM
+          options:
+            accepts_mime_types:
+            - video/webm
+            max_file_size: '5000000'
+            required: false
+          type: file
+      value:
+        autoplay: null
+        controls: null
+        legend: null
+        loop: null
+        mp4: null
+        poster: null
+        transcription: null
+        webm: null
+
+
+
