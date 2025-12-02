@@ -1,0 +1,23 @@
+## LANGUAGE
+defaultContentLanguage: en
+languageCode: en
+
+## ADVANCED
+build:
+  _merge: deep
+  buildStats:
+    _merge: deep
+    disableClasses: false
+    disableIDs: true
+    disableTags: false
+    enable: true
+enableRobotsTXT: true
+imaging:
+  quality: 75
+markup:
+  tableOfContents:
+    ordered: true
+pagination:
+  pagerSize: 9
+removePathAccents: true
+timeout: 100000
